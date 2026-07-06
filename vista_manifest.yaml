@@ -1,0 +1,17 @@
+apiVersion: vista.fortiminds.io/v1
+businessApplication:
+  criticality: Tier2
+  id: 6e04d1fc-2e64-4c23-977e-28be7898b7b1
+  name: test_fm_vista_benchmark_java
+governance:
+  enforced: true
+  policies:
+    - VISTA-CONTEXT-001
+kind: RepositoryManifest
+metadata:
+  organisation: testveracode
+  repository: benchmark-java
+scanners:
+  - enabled: true
+    name: veracode
+    profile: test_fm_vista_benchmark_java
